@@ -1,0 +1,91 @@
+body {
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 100%;
+    max-width: 400px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 30px 25px;
+}
+.cadastro h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.cadastro label {
+    font-weight: bold;
+    margin-top: 10px;
+    color: #444;
+}
+.cadastro input[type="text"],
+.cadastro input[type="password"],
+.cadastro input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 3px;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+.cadastro input[readonly] {
+    background: #e9e9e9;
+}
+.senha-container {
+    display: flex;
+    align-items: center;
+}
+.toggleSenha {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    margin-left: 5px;
+}
+.feedback {
+    font-size: 0.9rem;
+    color: #d32f2f;
+    height: 18px;
+    display: block;
+}
+input.success {
+    border-color: #2e7d32;
+}
+.feedback.success {
+    color: #2e7d32;
+}
+button[type="submit"] {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 15px;
+    width: 100%;
+    transition: background 0.2s;
+}
+button[type="submit"]:hover {
+    background: #0056b3;
+}
+.container {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+}
+.form{
+    align-items: center;
+    flex-direction: row;
+}
+
+.cadastro{
+    justify-content: center;
+    
+}
